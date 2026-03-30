@@ -147,7 +147,7 @@
     "tslint-config-prettier": "^1.18.0",
     "typescript": "^3.8.3",
     "webpack-bundle-analyzer": "^3.6.1",
-    "yaml": "^2.2.2"
+    "yaml": "^2.8.3"
   },
   "resolutions": {
     "workbox-webpack-plugin": "6.6.0"
